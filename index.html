@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lane Rush - Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .game-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+
+        .section-header {
+            font-size: 1.1rem;
+            letter-spacing: -0.02em;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+    <!-- Navbar -->
+    <nav class="border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 bg-emerald-500 rounded-xl flex items-center justify-center">
+                    <i class="fa-solid fa-car text-white text-xl"></i>
+                </div>
+                <div>
+                    <span class="font-display text-2xl font-semibold tracking-tight">Lane Rush</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-x-4 text-sm">
+                <a href="#privacy" class="text-slate-400 hover:text-white transition-colors">Privacy</a>
+                <a href="#support" class="text-slate-400 hover:text-white transition-colors">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="max-w-4xl mx-auto px-6 pt-16 pb-12 text-center">
+        <div class="inline-flex items-center gap-x-2 bg-slate-900 border border-slate-800 rounded-2xl px-4 py-1.5 mb-6">
+            <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+            <span class="text-emerald-400 text-sm font-medium">Available on the App Store</span>
+        </div>
+        
+        <h1 class="font-display text-6xl tracking-tighter font-semibold mb-4">
+            Lane Rush
+        </h1>
+        <p class="text-xl text-slate-400 max-w-md mx-auto">
+            Dodge. Smash. Survive.
+        </p>
+        
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="#" 
+               class="inline-flex items-center gap-x-2 bg-white text-slate-900 px-6 py-3 rounded-2xl font-semibold text-sm hover:bg-slate-100 transition-all active:scale-[0.985]">
+                <i class="fa-solid fa-download"></i>
+                <span>Download on App Store</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- How to Play -->
+    <div class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <div class="grid md:grid-cols-2 gap-8">
+            <div>
+                <h2 class="section-header font-semibold mb-4 text-slate-300">How to Play</h2>
+                <div class="space-y-4 text-slate-400">
+                    <div class="flex gap-4">
+                        <div class="w-6 h-6 bg-slate-800 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <span class="text-xs font-mono">1</span>
+                        </div>
+                        <div>
+                            <span class="font-medium text-white">Change lanes</span><br>
+                            <span class="text-sm">Swipe left or right, or tap either side of the screen.</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-6 h-6 bg-slate-800 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <span class="text-xs font-mono">2</span>
+                        </div>
+                        <div>
+                            <span class="font-medium text-white">Smash cars</span><br>
+                            <span class="text-sm">Tap an enemy car when it's right next to you to destroy it and earn bonus points.</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-6 h-6 bg-slate-800 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <span class="text-xs font-mono">3</span>
+                        </div>
+                        <div>
+                            <span class="font-medium text-white">Survive longer</span><br>
+                            <span class="text-sm">The game gets faster. Stay sharp!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                <h3 class="font-semibold mb-3">Quick Tips</h3>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-emerald-400 mt-1"></i> 
+                        <span>Stay in the middle lane when possible for better options.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-emerald-400 mt-1"></i> 
+                        <span>Smash cars for big points — it can turn a run around.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-emerald-400 mt-1"></i> 
+                        <span>High scores are saved automatically on your device.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Support Section -->
+    <div id="support" class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800 bg-slate-900">
+        <div class="max-w-xl">
+            <h2 class="section-header font-semibold text-xl mb-2">Need Help?</h2>
+            <p class="text-slate-400 mb-6">
+                We're happy to help with any issues, questions, or feedback about Lane Rush.
+            </p>
+            
+            <div class="bg-slate-950 border border-slate-800 rounded-2xl p-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 bg-emerald-500/10 rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-envelope text-emerald-400 text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-sm text-slate-400">Email Support</div>
+                        <a href="mailto:choiknapthe@gmail.com" 
+                           class="font-medium text-lg hover:underline">choiknapthe@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="mt-6 pt-6 border-t border-slate-800 text-sm text-slate-400">
+                    <p>Response time is usually within 1-2 business days.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Policy -->
+    <div id="privacy" class="max-w-4xl mx-auto px-6 py-16 border-t border-slate-800">
+        <div class="max-w-2xl">
+            <h2 class="font-display text-3xl font-semibold tracking-tight mb-3">Privacy Policy</h2>
+            <p class="text-sm text-slate-400 mb-8">Last updated: February 2026</p>
+
+            <div class="prose prose-invert text-slate-300 max-w-none">
+                <p class="text-lg">Lane Rush does not collect any personal information.</p>
+                
+                <h3 class="font-semibold mt-8 mb-3 text-lg">What We Collect</h3>
+                <p>Lane Rush does <strong>not</strong> collect, store, or transmit any of the following:</p>
+                <ul class="list-disc pl-5 space-y-1 mt-2 text-sm">
+                    <li>Personal information (name, email, age, etc.)</li>
+                    <li>Location data</li>
+                    <li>Device identifiers for advertising</li>
+                    <li>Analytics or usage tracking</li>
+                    <li>Crash reports sent to third parties</li>
+                </ul>
+
+                <h3 class="font-semibold mt-8 mb-3 text-lg">Local Data Only</h3>
+                <p>The only data stored by the game is your high score, which is saved locally on your device using standard iOS UserDefaults. This data never leaves your device and is not accessible to us.</p>
+
+                <h3 class="font-semibold mt-8 mb-3 text-lg">Third-Party Services</h3>
+                <p>Lane Rush does not use any third-party analytics, advertising, or tracking SDKs.</p>
+
+                <h3 class="font-semibold mt-8 mb-3 text-lg">Changes to This Policy</h3>
+                <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page.</p>
+
+                <div class="mt-10 p-4 bg-slate-900 border border-slate-800 rounded-xl text-sm">
+                    <strong>Questions?</strong><br>
+                    If you have any questions about this privacy policy, please contact us at 
+                    <a href="mailto:choiknapthe@gmail.com" class="text-emerald-400 hover:underline">choiknapthe@gmail.com</a>.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-8">
+        <div class="max-w-4xl mx-auto px-6 text-center text-sm text-slate-500">
+            <p>© 2026 Lane Rush. All rights reserved.</p>
+            <p class="mt-1">Made with ❤️ for pure arcade fun.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple tailwind script
+        function initializeTailwind() {
+            console.log('%c[Lane Rush Support] Simple GitHub Pages site ready.', 'color:#64748b');
+        }
+        window.onload = initializeTailwind;
+    </script>
+</body>
+</html>
